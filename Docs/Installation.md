@@ -435,13 +435,17 @@ Lower the top plate onto the extrusion, making sure the Chicago bolt slides into
 
 ![Step 52](Images/XY%20Joints/52%20Top%20plate.png)
 
-### 53. Tighten the shoulder bolts
+### 53. Align and tighten the shoulder bolts
 
-Tighten the two shoulder bolts into the bottom plate, seating their shoulders firmly.
+The holes have a little clearance, so the top plate can shift a few tenths of a millimetre over the bottom one. If it's off centre, the two bearings no longer line up and the Chicago bolt binds, which wears out a bearing within a few prints. Before tightening, push the top plate front to back: at each end of its play the Chicago bolt binds, and in the middle it spins freely. Hold it in the middle and keep spinning the Chicago bolt while you tighten the two shoulder bolts into the bottom plate, seating their shoulders firmly. If the bolt starts to drag, loosen and re-centre.
+
+![Pushing the top plate through its play](Images/XY%20Joints/XY%20Joint%20Plate%20Play.gif)
+
+The clip shows the right joint of the carbon fiber version. A [full-size MP4](Images/XY%20Joints/XY%20Joint%20Plate%20Play.mp4) is next to it.
 
 ### 54. Lock the plates to the extrusion
 
-Tighten the T-nut bolts, or the through bolts, to lock the plates to the toolhead extrusion.
+Tighten the T-nut bolts, or the through bolts, to lock the plates to the toolhead extrusion. Keep spinning the Chicago bolt as you do: these bolts can pull the top plate off centre too.
 
 ### 55. Close the Chicago bolt
 
@@ -451,7 +455,7 @@ Screw the M4×8 ultra-thin flat head into the top of the Chicago bolt, with a dr
 
 ### 56. Spin check
 
-Turn the Chicago bolt and the bearing stack by hand. Both should spin freely.
+Turn the Chicago bolt and the bearing stack by hand. Both should spin freely. If the Chicago bolt drags, go back to step 53 and re-centre the top plate.
 
 ### 57. Remove the tape
 
