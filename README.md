@@ -98,6 +98,11 @@ The plates are 3D printed at 6 mm with M3 heat-set inserts. This is the easiest 
 - **Aluminium lever arms.** The shared tensioner lever arm ([`Shared Components/For Cutting`](Shared%20Components/For%20Cutting)) can be machined from aluminium as it is, with no changes to the file, and fits the printed and CF versions; there's a [photo on a CF build](CF%20Version/README.md#build-photos). The metal version has its own 5 mm arm (see above). Machined aluminium arms for all three versions will be available to buy at some point. Until then, print or cut them from the files in this repo.
 - **Leave a gap between each pulley and its bearing.** The GT2 pulleys are held by set screws, so you set their height by hand. Leave about 0.5 mm between the pulley face and the nearest bearing; a feeler gauge or a folded piece of paper makes a good shim while you tighten the set screws. The pulley turns with the shaft but the bearing's outer ring doesn't, so a pulley pushed against the bearing will rub. The toothed part of the pulley is 7 mm wide for a 6 mm belt, so this small offset doesn't affect belt tracking.
 
+## Roadmap
+
+- **XY joint spacers for top-mounted back motors.** With the back motors on top, the endstop sits at a different height from the XY joint's plates, so it's triggered by the XY joint's spacers instead (see [Motor up or motor down](Docs/Installation.md#motor-up-or-motor-down)). The spacers will grow slightly in outer size so they press the endstop reliably.
+- **Moving away from shoulder bolts.** We're looking at whether the shoulder bolts can be replaced, starting with whether it's feasible.
+
 ## Changes from the original
 
 Compared with [Stanciu-Andrei's Sovol SV08 AWD Mod](https://github.com/Stanciu-Andrei/SovolSV08_AWD_Mod):
