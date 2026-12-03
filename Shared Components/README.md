@@ -26,6 +26,14 @@ The XY joint pulley spacers are optional. They sit above and below the live idle
 
 - **They're sized for the same set screw version of the pulley, assuming a 10 mm total height.** If your pulley is a different height, split the difference between the two spacers: for a 9.6 mm pulley, make each spacer 0.2 mm longer; for a 10.4 mm pulley, make each 0.2 mm shorter.
 - **The left joint takes two of the same spacer; the right joint takes one top and one bottom spacer**, because its pulley sits higher on the shaft.
+- **The CF 9 mm belt build has its own set**, one top and one bottom spacer per joint:
+
+| Qty | Part |
+|---:|---|
+| 1 | [9mm Belt Mod XY Joint Left Live Idler Pulley Spacer Top](Print%20Ready/For%20Viewing/9mm%20Belt%20Mod%20XY%20Joint%20Left%20Live%20Idler%20Pulley%20Spacer%20Top.stl) |
+| 1 | [9mm Belt Mod XY Joint Left Live Idler Pulley Spacer Bottom](Print%20Ready/For%20Viewing/9mm%20Belt%20Mod%20XY%20Joint%20Left%20Live%20Idler%20Pulley%20Spacer%20Bottom.stl) |
+| 1 | [9mm XY Joint Right Live Idler Pulley Top](Print%20Ready/For%20Viewing/9mm%20XY%20Joint%20Right%20Live%20Idler%20Pulley%20Top.stl) |
+| 1 | [9mm XY Joint Right Live Idler Pulley Bottom](Print%20Ready/For%20Viewing/9mm%20XY%20Joint%20Right%20Live%20Idler%20Pulley%20Bottom.stl) |
 
 ## For Cutting
 
