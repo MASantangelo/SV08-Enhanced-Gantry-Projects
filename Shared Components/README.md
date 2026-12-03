@@ -14,8 +14,18 @@ Oriented for printing, with holes enlarged by about 0.3 mm for printing toleranc
 | 2 | [Front Spacer Plate 20mm](Print%20Ready/For%20Viewing/2x%20Front%20Spacer%20Plate%2020mm%20-%20For%20Printing.stl) |
 | 2 | [Printed Back Motor Spacer](Print%20Ready/For%20Viewing/2x%20Printed%20Back%20Motor%20Spacer%20-For%20Printing.stl) |
 | 2 | [XY Live Idler Spacer](Print%20Ready/For%20Viewing/2x%20XY%20Live%20Idler%20Spacer%20-%20For%20Printing.stl) |
+| 2 | [XY Joint Left Live Idler Pulley Spacer](Print%20Ready/For%20Viewing/2x%20XY%20Joint%20Left%20Live%20Idler%20Pulley%20Spacer%20-%20For%20Printing.stl) |
+| 1 | [XY Joint Right Live Idler Pulley Top Spacer](Print%20Ready/For%20Viewing/1x%20XY%20Joint%20Right%20Live%20Idler%20Pulley%20Top%20Spacer%20-%20For%20Printing.stl) |
+| 1 | [XY Joint Right Live Idler Pulley Bottom Spacer](Print%20Ready/For%20Viewing/1x%20XY%20Joint%20Right%20Live%20Idler%20Pulley%20Bottom%20Spacer%20-%20For%20Printing.stl) |
 
 Part names link to 3D previews. The STEP files sit next to them in [`Print Ready`](Print%20Ready).
+
+### XY joint pulley spacers
+
+The XY joint pulley spacers are optional. They sit above and below the live idler pulley on its Chicago bolt and hold the pulley at the right height, centred on its belt, instead of relying on the set screws alone. They're for builders worried about the set screw version at high belt tension.
+
+- **They're sized for the same set screw version of the pulley, assuming a 10 mm total height.** If your pulley is a different height, split the difference between the two spacers: for a 9.6 mm pulley, make each spacer 0.2 mm longer; for a 10.4 mm pulley, make each 0.2 mm shorter.
+- **The left joint takes two of the same spacer; the right joint takes one top and one bottom spacer**, because its pulley sits higher on the shaft.
 
 ## For Cutting
 
