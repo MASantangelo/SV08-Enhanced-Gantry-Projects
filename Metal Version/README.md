@@ -16,6 +16,7 @@ The metal variant: every gantry plate is machined from 5 mm 6061 aluminium, with
 | Machine the plates | [Base Components](Base%20Components), with the [hole guide for machining](#hole-guide-for-machining) |
 | Print the shared parts | [Shared Components/Print Ready](../Shared%20Components/Print%20Ready), or all at once from the [Metal Printed Components 3MF](Base%20Components/Metal%20Printed%20Components.3mf) |
 | Look at the assembly in 3D | [Full assembly STL](For%20Viewing/SV08-M5%20Dual%20Shear%20Live%20Idlers%20Front%20Tensioners.stl) · [Sub-assemblies](Base%20Assemblies/For%20Viewing) |
+| Run 9 mm belts | There's no metal 9 mm build yet. The 9 mm version is in the CF section: [9mm Belt Mod](../CF%20Version/9mm%20Belt%20Mod) |
 
 ## Full assembly
 

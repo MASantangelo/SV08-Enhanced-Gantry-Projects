@@ -25,8 +25,9 @@ Part names link to 3D previews. The STEP files sit next to them in [`Print Ready
 The XY joint pulley spacers are optional. They sit above and below the live idler pulley on its Chicago bolt and hold the pulley at the right height, centred on its belt, instead of relying on the set screws alone. They're for builders worried about the set screw version at high belt tension.
 
 - **They're sized for the same set screw version of the pulley, assuming a 10 mm total height.** If your pulley is a different height, split the difference between the two spacers: for a 9.6 mm pulley, make each spacer 0.2 mm longer; for a 10.4 mm pulley, make each 0.2 mm shorter.
-- **The left joint takes two of the same spacer; the right joint takes one top and one bottom spacer**, because its pulley sits higher on the shaft.
-- **The CF 9 mm belt build has its own set**, one top and one bottom spacer per joint:
+- **On the CF 6 mm and metal builds, the left joint takes two of the same spacer; the right joint takes one top and one bottom spacer**, because its pulley sits higher on the shaft.
+- **The printed gantry uses its own spacers**, a top and a bottom for each joint, in [`Printed Version/Base Components`](../Printed%20Version/Base%20Components). Its pulleys sit at slightly different heights from the CF and metal builds.
+- **The CF 9 mm belt build has its own set**, one top and one bottom spacer per joint. These are sized for the 9 mm belt version of the set screw pulley, assuming a 14 mm total height; split any difference between the two spacers the same way.
 
 | Qty | Part |
 |---:|---|

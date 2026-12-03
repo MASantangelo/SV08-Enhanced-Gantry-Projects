@@ -29,7 +29,9 @@
       "MG9H Linear Rail Slide": "MGN9H Linear Rail Slide",
       "Y Axis Linear Rail": "Y MGN9H Rail 402mm",
       "Y Axis Linear Rail MG9H 402mm": "Y MGN9H Rail 402mm",
-      "X Axis Linear Rail (MG12H 406mm)": "X MGN12H Rail 406mm"
+      "X Axis Linear Rail (MG12H 406mm)": "X MGN12H Rail 406mm",
+      "XY Joint Right Live Idler Pulley Top": "XY Joint Right Live Idler Pulley Top Spacer",
+      "XY Joint Right Live Idler Pulley Bottom": "XY Joint Right Live Idler Pulley Bottom Spacer"
     },
     "rename_patterns": [
       [
@@ -39,6 +41,10 @@
       [
         "^(M\\d)x(\\d+)mm ",
         "\\1 x \\2mm "
+      ],
+      [
+        " - Adjusted Belt Path Pulleys$",
+        ""
       ]
     ],
     "ignore_parts": [],
